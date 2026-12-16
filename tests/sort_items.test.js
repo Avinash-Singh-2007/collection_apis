@@ -2,7 +2,7 @@ const { describe, it } = require("node:test");
 const assert = require("node:assert");
 const { orderBy } = require("../src/02_sort_items");
 
-describe("Testing partition of array", () => {
+describe("Testing order by function of array", () => {
     it(`should give ["elephant", "ant", "cat"] for ["ant", "elephant", "cat"], word => word.length, "desc")`, () => {
         assert.deepStrictEqual(
             orderBy(["ant", "elephant", "cat"], (word) => word.length, "desc"),

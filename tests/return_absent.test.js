@@ -1,16 +1,16 @@
 const { describe, it } = require("node:test");
 const assert = require("node:assert");
-const { difference } = require("../src/03_return_absent");
+const { intersection } = require("../src/04_return_same");
 
-describe("Testing partition of array", () => {
-    it(`should give [2,3,4,5] for [1,2,3,4,5,5],[5,1])`, () => {
+describe("Testing ", () => {
+    it(`should give [2,3,4,5] for [1,2,3,4,5,5],[2,3,4,5])`, () => {
         assert.deepStrictEqual(
-            difference([1, 2, 3, 4, 5, 5], [5, 1]),
-            [2, 3, 4],
+            intersection([1, 2, 3, 4, 5, 5], [2, 3, 4, 5]),
+            [2, 3, 4, 5],
         );
     });
 
-    it(`should give [] for [1,1,1,1,1],[1])`, () => {
-        assert.deepStrictEqual(difference([1, 1, 1, 1, 1], [1]), []);
+    it(`should give [] for [1,1,1,1,1],[2])`, () => {
+        assert.deepStrictEqual(intersection([1, 1, 1, 1, 1], [2]), []);
     });
 });
